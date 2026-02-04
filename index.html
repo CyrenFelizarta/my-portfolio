@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyren Mae | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <header class="topbar" id="top">
+        <a class="brand" href="#top">
+            <span class="dot"></span>
+            <span>Cyren Mae B. Felizarta</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="#contact" class="btn btn-small">Hire me</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="pill">Web Developer • Student • Builder</p>
+                <h1>
+                    Hi, I’m <span class="accent">Cyren Mae</span> 👋
+                </h1>
+                <p class="subtitle">
+                    I build clean, responsive web apps and systems. I enjoy turning ideas into usable, modern
+                    interfaces.
+                </p>
+
+                <div class="hero-cta">
+                    <a class="btn" href="#projects">View Projects</a>
+                    <button class="btn btn-ghost" id="copyEmailBtn" type="button">Copy Email</button>
+                </div>
+
+                <div class="hero-meta">
+                    <div class="meta-card">
+                        <span class="meta-label">Location</span>
+                        <span class="meta-value">Philippines</span>
+                    </div>
+                    <div class="meta-card">
+                        <span class="meta-label">Focus</span>
+                        <span class="meta-value">Web • Maps • Systems</span>
+                    </div>
+                    <div class="meta-card">
+                        <span class="meta-label">Available</span>
+                        <span class="meta-value">Freelance</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="avatar">
+                    <div class="avatar-inner">
+                        <img src="cyren.jpg" alt="Cyren Mae" class="avatar-img">
+                    </div>
+                </div>
+
+                <div class="hero-card-body">
+                    <h3>Quick Profile</h3>
+                    <ul class="checklist">
+                        <li>Responsive UI & clean layouts</li>
+                        <li>JavaScript interactions</li>
+                        <li>Laravel / PHP systems</li>
+                        <li>Map-based apps (Mapbox)</li>
+                    </ul>
+
+                    <div class="social-row">
+                        <a class="chip" href="https://github.com/CyrenFelizarta" aria-label="GitHub">GitHub</a>
+                        <a class="chip" href="https://www.facebook.com/Chichai.78" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head">
+                <h2>About</h2>
+                <p>Short intro + what I do best.</p>
+            </div>
+
+            <div class="card">
+                <div class="about-grid">
+                    <div>
+                        <h3>Who I am</h3>
+                        <p>
+                            I’m a developer who enjoys building practical web systems and modern user interfaces.
+                            I focus on responsive design, clean code, and smooth user experience.
+                        </p>
+                        <p>
+                            I’m currently working on projects related to business mapping, zoning visualization, and
+                            management systems.
+                        </p>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-num">10+</span>
+                            <span class="stat-label">UI Components</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">Tech Stacks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-head">
+                <h2>Skills</h2>
+                <p>Core technologies and tools.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card skill">
+                    <h3>Frontend</h3>
+                    <p>HTML, CSS, JavaScript, Responsive UI, Animations</p>
+                    <div class="tags">
+                        <span class="tag">Flex/Grid</span>
+                        <span class="tag">UX</span>
+                        <span class="tag">Accessibility</span>
+                    </div>
+                </div>
+
+                <div class="card skill">
+                    <h3>Backend</h3>
+                    <p>PHP, Laravel (Query Builder), Auth, CRUD</p>
+                    <div class="tags">
+                        <span class="tag">REST</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Security</span>
+                    </div>
+                </div>
+
+                <div class="card skill">
+                    <h3>Maps / Data</h3>
+                    <p>Mapbox GL, GeoJSON, Dataset Visualization</p>
+                    <div class="tags">
+                        <span class="tag">Zoning</span>
+                        <span class="tag">Markers</span>
+                        <span class="tag">Layers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-head">
+                <h2>Projects</h2>
+                <p>Filterable cards</p>
+            </div>
+
+            <div class="project-toolbar">
+                <div class="filters" id="filters">
+                    <button class="filter active" data-filter="all">All</button>
+                    <button class="filter" data-filter="web">Web</button>
+                    <button class="filter" data-filter="maps">Maps</button>
+                    <button class="filter" data-filter="system">System</button>
+                </div>
+
+                <input class="search" id="projectSearch" type="search" placeholder="Search projects..." />
+            </div>
+
+            <div class="grid-3" id="projectGrid">
+                <article class="card project" data-tags="maps web">
+                    <div class="project-top">
+                        <h3>Business Mapping & Zoning</h3>
+                        <span class="badge">Maps</span>
+                    </div>
+                    <p>Interactive map with business markers, zoning polygons, and sidebar details.</p>
+                </article>
+
+                <article class="card project" data-tags="system web">
+                    <div class="project-top">
+                        <h3>News Management System</h3>
+                        <span class="badge">System</span>
+                    </div>
+                    <p>Role-based admin system where each school manages its own news posts.</p>
+                </article>
+
+                <article class="card project" data-tags="system web">
+                    <div class="project-top">
+                        <h3>Student Report Card</h3>
+                        <span class="badge">Laravel</span>
+                    </div>
+                    <p>Printable report card layout with role-based restrictions and attendance.</p>
+                </article>
+
+                <article class="card project" data-tags="system">
+                    <div class="project-top">
+                        <h3>DTR Attendance System</h3>
+                        <span class="badge">System</span>
+                    </div>
+                    <p>Daily time record dashboard with admin remarks modal + image uploads.</p>
+                </article>
+
+                <article class="card project" data-tags="web">
+                    <div class="project-top">
+                        <h3>Portfolio Website</h3>
+                        <span class="badge">Web</span>
+                    </div>
+                    <p>Modern responsive portfolio layout with smooth scroll and filters.</p>
+                </article>
+
+                <article class="card project" data-tags="maps">
+                    <div class="project-top">
+                        <h3>GeoJSON Layer Viewer</h3>
+                        <span class="badge">Maps</span>
+                    </div>
+                    <p>Simple tool for viewing and styling polygon layers and markers.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head">
+                <h2>Contact</h2>
+                <p>Send a message</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Let’s work together</h3>
+
+                    <div class="contact-box">
+                        <div>
+                            <span class="info-label">Email</span>
+                            <span class="info-value" id="emailText">cyrenmae.felizarta19@gmail.com</span>
+                        </div>
+                        <button class="btn btn-small" id="copyEmailBtn2" type="button">Copy</button>
+                    </div>
+
+                    <div class="contact-links">
+                        <a href="https://github.com/CyrenFelizarta" class="chip">GitHub</a>
+                        <a href="https://www.facebook.com/Chichai.78" class="chip">Facebook</a>
+                    </div>
+                </div>
+
+                <form class="card form" id="contactForm">
+                    <div class="form-row">
+                        <label>Name</label>
+                        <input type="text" id="name" placeholder="Your name" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="you@example.com" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label>Message</label>
+                        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button class="btn" type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-row">
+            <span>© <span id="year"></span> Cyren Mae. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
